@@ -11,9 +11,17 @@ public class Personaje {
  public void mostrarInfo() {
  System.out.println(nom + " tiene " + dinero + "$.");
  }
- 
+
+ public void ganarDinero () {
+    //Añade una línea para modificar la variable
+    dinero += 250;
+    // Añade una línea para escribir la frase final
+    System.out.println(nom + " gana 250$ !");
+}
+
  public static void main(String[] args) {
  Personaje jugador = new Personaje("Trevor", 500);
  jugador.mostrarInfo();
+ jugador.ganarDinero();
  }
 }
