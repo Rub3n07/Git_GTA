@@ -3,17 +3,23 @@ public class Personaje {
     private int dinero;
 
     public Personaje(String nom, int dinero) {
-    this.nom = nom;
-    this.dinero = dinero;
+        this.nom = nom;
+        this.dinero = dinero;
     }
 
     public void mostrarInfo() {
-    System.out.println(nom + " tiene " + dinero + "$.");
+        System.out.println(nom + " tiene " + dinero + "$.");
     }
-    
+
     public static void main(String[] args) {
-    Personaje jugador = new Personaje("Trevor", 500);
-    jugador.mostrarInfo();
+        Personaje jugador = new Personaje("Trevor", 500);
+        jugador.mostrarInfo();
+        jugador.ganarDinero();
+    }
+
+    public void ganarDinero(){
+        dinero+=250;
+        System.out.println(nom+ " gana 250$!");
     }
 }
 
