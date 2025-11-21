@@ -12,7 +12,7 @@ public class Personaje {
     }
 
     public static void main(String[] args) {
-        Personaje jugador = new Personaje("Trevor", 500);
+        Personaje jugador = new Personaje("Franklin", 500);
         jugador.mostrarInfo();
         jugador.ganarDinero();
     }
