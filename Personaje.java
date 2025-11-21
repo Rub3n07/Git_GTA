@@ -21,5 +21,30 @@ public class Personaje {
         dinero+=250;
         System.out.println(nom+ " gana 250$!");
     }
+
+    public void randomMission(){
+        int random = (int) (Math.random()*5-1)+1+1;
+        switch(random){
+            case 1:
+                System.out.println(nom+ " recibe una misión aleatoria: regar las flores.");
+            break;
+
+            case 2:
+                System.out.println(nom+ " recibe una misión aleatoria: pasear al perro.");
+            break;
+
+            case 3:
+                System.out.println(nom+ " recibe una misión aleatoria: cortar el cesped.");
+            break;
+
+            case 4:
+                System.out.println(nom+ " recibe una misión aleatoria: atracar un banco.");
+            break;
+
+            case 5:
+                System.out.println(nom+ " recibe una misión aleatoria: asesinar a ruben.");
+            break;
+        }
+    }
 }
 
