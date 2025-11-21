@@ -12,10 +12,8 @@ public class Personaje {
     }
 
     public static void main(String[] args) {
-        Personaje jugador = new Personaje("Franklin", 500);
-     
-        jugador.ganarDinero();
-    }
+        Personaje jugador = new Personaje("Trevor", 500);
+         }
 
     public void ganarDinero(){
         dinero+=250;
