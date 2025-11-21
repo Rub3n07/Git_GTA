@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Personaje {
 
  private String nom;
@@ -19,9 +21,20 @@ public class Personaje {
     System.out.println(nom + " gana 250$ !");
 }
 
+public void cambiarNombre() {
+    Scanner scanner = new Scanner(System.in);
+
+    System.out.print("Introduce el nuevo nombre: ");
+    String nuevoNombre = scanner.nextLine();
+
+    System.out.println("El nombre del personaje " + nom + " ahora es " + nuevoNombre);
+    this.nom = nuevoNombre;
+}
+
  public static void main(String[] args) {
  Personaje jugador = new Personaje("Franklin", 500);
  jugador.mostrarInfo();
  jugador.ganarDinero();
+ jugador.cambiarNombre();
  }
 }
